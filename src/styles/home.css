@@ -872,3 +872,188 @@ body.home-body {
     transition: none;
   }
 }
+
+/* Homepage V4: editorial layout, scoped to the homepage. */
+.home-body {
+  --home-bg: #fff;
+  --home-surface: #fff;
+  --home-navy: #143e30;
+  --home-ink: #202a25;
+  --home-green: #117750;
+  --home-green-hover: #0d6344;
+  --home-muted: #596c61;
+  --home-border: #dce3da;
+  --home-subtle: #f4f5f0;
+  --home-serif: "Source Serif 4", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+}
+
+.home-body .header-inner,
+.home-body main.home-main,
+.home-body .footer-inner {
+  max-width: 1504px;
+}
+
+.home-body .home-main { padding-bottom: 72px; }
+.home-body .site-nav a { font-size: .84rem; }
+.home-body .site-nav a:hover,
+.home-body .site-nav a.is-current { background: transparent !important; }
+
+.home-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  gap: clamp(30px, 4vw, 72px);
+  min-height: 400px;
+  padding: 30px 0 36px;
+  border-bottom: 1px solid var(--home-border);
+}
+.home-hero::before,
+.home-hero::after { display: none; }
+.hero-copy h1 {
+  max-width: 690px;
+  margin-bottom: 22px;
+  font-family: var(--home-serif);
+  font-size: clamp(2.75rem, 3.35vw, 3.4rem);
+  font-weight: 650;
+  letter-spacing: -.025em;
+  line-height: 1.28;
+}
+.hero-intro {
+  max-width: 570px;
+  margin-bottom: 27px;
+  color: var(--home-muted);
+  line-height: 1.85;
+}
+.home-search { max-width: 590px; border-color: #aebdb1; }
+.popular-searches { margin-top: 17px; gap: 8px 16px; }
+.popular-searches a {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  border-bottom: 1px solid #9dbba8;
+  line-height: 1.7;
+}
+.hero-botanical { display: block; margin-right: 0; }
+.hero-botanical img {
+  width: 100%;
+  height: clamp(290px, 24vw, 390px);
+  object-fit: cover;
+  object-position: center;
+  mix-blend-mode: normal;
+  opacity: 1;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.botanical-caption {
+  display: block;
+  padding-top: 8px;
+  color: var(--home-muted);
+  font-family: var(--home-serif);
+  font-size: .81rem;
+  text-align: right;
+}
+.home-section { margin-top: 54px; }
+.section-heading { margin-bottom: 25px; }
+.section-heading::before { display: none; }
+.section-heading h2,
+.resource-heading h2,
+.genome-hub h2 { font-family: var(--home-serif); }
+.section-heading h2 { font-size: 1.8rem; letter-spacing: -.015em; }
+.domain-grid { gap: 0; border-top: 1px solid var(--home-border); border-left: 1px solid var(--home-border); }
+.domain-card {
+  grid-template-columns: minmax(0, 1fr) 72px;
+  gap: 12px;
+  min-height: 156px;
+  padding: 22px 23px;
+  border: 0;
+  border-right: 1px solid var(--home-border);
+  border-bottom: 1px solid var(--home-border);
+  border-radius: 0;
+  background: var(--home-surface);
+}
+.domain-card:hover { background: var(--home-subtle); border-color: var(--home-border); }
+.domain-copy { grid-column: 1; grid-row: 1; gap: 7px; }
+.domain-visual { grid-column: 2; grid-row: 1; border: 0; }
+.domain-visual img { width: 66px; height: 66px; }
+.domain-id {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  font-size: .76rem;
+  letter-spacing: .08em;
+}
+.domain-title { font-family: var(--home-serif); font-size: 1.2rem; line-height: 1.35; }
+.domain-summary { color: var(--home-muted); font-size: .82rem; line-height: 1.55; }
+.resource-section { margin-top: 58px; padding-top: 0; border: 0; }
+.resource-column { padding: 0 30px; }
+.resource-heading { min-height: 50px; }
+.resource-heading svg { display: none; }
+.resource-heading h2 { font-size: 1.35rem; }
+.resource-list li { border-bottom-color: var(--home-border); }
+.featured-method { grid-template-columns: 1fr auto; gap: 3px 12px; min-height: 71px; padding: 10px 0; }
+.method-name { font-size: .92rem; }
+.method-domain { grid-column: 2; grid-row: 1; padding: 0; border-radius: 0; background: none; }
+.method-description { grid-column: 1 / -1; color: var(--home-muted); font-size: .78rem; }
+.resource-link { grid-template-columns: minmax(0, 1fr) auto; min-height: 71px; }
+.resource-link--typed { grid-template-columns: 36px minmax(0, 1fr) auto; }
+.resource-bullet { display: none; }
+.resource-title { font-size: .87rem; }
+.genome-hub {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 64px;
+  padding: 32px 38px;
+  border-top: 2px solid var(--home-navy);
+  background: var(--home-subtle);
+}
+.hub-kicker { color: var(--home-green-hover); font-size: .78rem; letter-spacing: .08em; }
+.genome-hub h2 { margin: 6px 0 9px; color: var(--home-navy); font-size: 1.6rem; }
+.genome-hub p { max-width: 700px; margin: 0; color: var(--home-muted); line-height: 1.7; }
+.genome-hub a { flex: 0 0 auto; color: var(--home-green-hover); font-weight: 650; text-decoration: none; }
+.genome-hub a:hover { text-decoration: underline; }
+
+html[data-theme="dark"] .home-body,
+html[data-theme="dark"] .home-body .site-header,
+html[data-theme="dark"] .home-body .site-footer {
+  --home-bg: #111b17;
+  --home-surface: #111b17;
+  --home-navy: #e5eee7;
+  --home-ink: #d7e2d9;
+  --home-green: #7dcba0;
+  --home-green-hover: #9cdeb4;
+  --home-muted: #a9bdb0;
+  --home-border: #34483b;
+  --home-subtle: #1b2a21;
+}
+html[data-theme="dark"] .home-search { border-color: var(--home-border); background: var(--home-subtle); }
+html[data-theme="dark"] .home-search button { background: #226b47; color: #fff; }
+html[data-theme="dark"] .domain-card:hover { background: var(--home-subtle); }
+html[data-theme="dark"] .home-body .site-nav a.is-current { color: var(--home-green) !important; }
+html[data-theme="dark"] .home-body .pm-brand-name { color: #d9eee0; }
+html[data-theme="dark"] .home-body .pm-brand-sub { color: #a9bdb0; }
+
+@media (max-width: 1100px) {
+  .home-hero { grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); }
+  .domain-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .resource-column:nth-child(3) { padding-top: 20px; }
+}
+@media (max-width: 800px) {
+  .home-hero { grid-template-columns: 1fr; padding-top: 36px; }
+  .hero-botanical { width: 100%; margin: 0; }
+  .hero-botanical img { width: 100%; height: 280px; }
+  .resource-section { margin-top: 42px; }
+}
+@media (max-width: 600px) {
+  .home-hero { padding: 31px 0 28px; }
+  .hero-copy h1 { font-size: 2.1rem; }
+  .hero-botanical img { height: 220px; }
+  .home-section { margin-top: 40px; }
+  .domain-grid { grid-template-columns: 1fr; }
+  .domain-card { min-height: 125px; padding: 18px; background: var(--home-surface); grid-template-columns: minmax(0, 1fr) 66px; }
+  .domain-title { font-size: 1.1rem; }
+  .domain-visual img { width: 58px; height: 58px; }
+  .resource-grid { display: block; }
+  .resource-column, .resource-column:first-child, .resource-column:last-child { padding: 20px 0; }
+  .genome-hub { display: block; margin-top: 36px; padding: 25px 22px; }
+  .genome-hub a { display: inline-block; margin-top: 17px; }
+}
