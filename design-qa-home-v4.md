@@ -4,7 +4,7 @@
 
 ## 设计变更
 
-- 首屏改为双栏文字与水稻图像，复用 `public/assets/home/botanical/rice-panicle-photo-v5.png`。
+- 首屏改为双栏文字与水稻图像，复用仓库现有照片并生成 53 KB WebP 版本。
 - 九领域改为开放式网格，保留原编号、标题、说明、图解及路由。
 - 精选方法、最新更新、文献与教程使用列表排版；内容继续来自原集合。
 - Plant Genome Hub 使用独立资源模块。
@@ -22,4 +22,4 @@
 
 ## 后续验收
 
-Lighthouse CLI 无法启动本机 Edge 的调试端口，因此没有生成评分。线上部署待完成。截图见交付目录。
+Lighthouse 移动端实测：Performance 98、Accessibility 100、Best Practices 100、SEO 100。首轮 PNG 图像版本的 Performance 为 73，WebP 优化后提升至 98。线上部署待完成。截图见交付目录。
